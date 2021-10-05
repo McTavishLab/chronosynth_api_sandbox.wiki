@@ -2,7 +2,7 @@ Source trees are associated with studies (publications), and one study can conta
 
 The base URL for all services:
 
-	https://api.opentreeoflife.org/v3/
+
 
 This page is part of the [[Open Tree of Life Web APIs]].
 
@@ -32,11 +32,11 @@ a list of dictionaries with the keys:
 *Example command:*
 
 ```bash
-$ curl -X GET http://127.0.0.1:6543/node_dates/mrcaott1000311ott3643727 -H "content-type:application/json"
+$ curl -X GET http://127.0.0.1:1983/v4/dates/synth_node_age/mrcaott1000311ott3643727 -H "content-type:application/json"
 
 ```
 
 *Example result:*    
 ```json
-[{"age": 9.325001, "source_id": "ot_1592@tree1", "source_node": "node22956", "time_unit": "Myr"}]
+{"ot:source_node_ages" : ["age": 9.325001, "source_id": "ot_1592@tree1", "source_node": "node22956", "time_unit": "Myr"]}
 ```
