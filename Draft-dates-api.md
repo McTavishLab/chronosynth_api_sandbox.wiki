@@ -38,5 +38,5 @@ $ curl -X GET http://127.0.0.1:1983/v4/dates/synth_node_age/mrcaott1000311ott364
 
 *Example result:*    
 ```json
-{"ot:source_node_ages" : ["age": 9.325001, "source_id": "ot_1592@tree1", "source_node": "node22956", "time_unit": "Myr"]}
+{"ot:source_node_ages" : [{"age": 9.325001, "source_id": "ot_1592@tree1", "source_node": "node22956", "time_unit": "Myr"}]}
 ```
