@@ -12,9 +12,6 @@ This page is part of the [[Open Tree of Life Web APIs]].
 ### <a name="node_dates"></a>node_dates
 
 
-```
-POST    /dates/node_dates/{SYNTH_NODE_ID}
-```
 
 **Input parameters**
 
@@ -23,7 +20,8 @@ POST    /dates/node_dates/{SYNTH_NODE_ID}
 * `node` : (string) A synth node id
 
 **Output parameters**
-a list of dictionaries with the keys:
+a dictionary with the key:
+* `ot:source_node_ages`: [list of dictionaries, with keys as below]
 * `age`: (float) 
 * `source_id` : (string) study_id@tree_id
 * `source_node` : (string) index of matched node in source tree
