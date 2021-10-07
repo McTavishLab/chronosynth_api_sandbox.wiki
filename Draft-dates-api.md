@@ -8,7 +8,7 @@ This page is part of the [[Open Tree of Life Web APIs]].
 
 | URL                                        | Verb   | Summary                |
 | -------------------------------------------|--------|------------------------|
-|[`/dates/node_dates/{SYNTH_NODE_ID}`](#node_date) | GET | Return a list of dictionaries with dates for that node for each dated study that aligns|
+|[`/dates/node_dates/{SYNTH_NODE_ID}`](#node_date) | GET | Returns a dictionary with dates for that node for each dated study that aligns with that node in the synth tree|
 ### <a name="node_dates"></a>node_dates
 
 
