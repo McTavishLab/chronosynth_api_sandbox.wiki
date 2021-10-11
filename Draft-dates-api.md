@@ -9,7 +9,7 @@ This page is part of the [[Open Tree of Life Web APIs]].
 | -------------------------------------------|--------|------------------------|
 |[`/dates/node_dates/{SYNTH_NODE_ID}`](#node_date) | GET | Returns a dictionary with dates for that node for each dated study that aligns with that node in the synth tree|
 ### <a name="node_dates"></a>node_dates
-
+If no dated trees in phylesystem have a node that aligns with that synth node (which is true for most nodes in the tree) it will return a dictionary {'ot:source_node_ages':[]}
 
 
 **Input parameters**
