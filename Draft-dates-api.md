@@ -1,6 +1,5 @@
 Source trees are associated with studies (publications), and one study can contain multiple trees. OpenTree uses a Git repository of NexSON files as the central document store, called [phylesystem](https://github.com/OpenTreeOfLife/phylesystem). Code for an API for the OpenTree treestore is in [this Github repository](https://github.com/OpenTreeOfLife/phylesystem-api) and there is detailed [documentation of the datastore API](https://github.com/OpenTreeOfLife/phylesystem-api/blob/master/docs/README.md). We also have a [study index in neo4j](https://github.com/OpenTreeOfLife/oti) that provides methods that search across studies.
 
-The base URL for all services:
 
 
 
@@ -30,7 +29,7 @@ a dictionary with the key:
 *Example command:*
 
 ```bash
-$ curl -X GET http://127.0.0.1:1983/v4/dates/synth_node_age/mrcaott1000311ott3643727 -H "content-type:application/json"
+$ curl -X GET http:dates.opentreeoflife.org/v4/dates/synth_node_age/mrcaott1000311ott3643727 -H "content-type:application/json"
 
 ```
 
