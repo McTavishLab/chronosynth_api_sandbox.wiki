@@ -29,7 +29,7 @@ a dictionary with the key:
 *Example command:*
 
 ```bash
-$ curl -X GET http:dates.opentreeoflife.org/v4/dates/synth_node_age/mrcaott1000311ott3643727 -H "content-type:application/json"
+$ curl -X GET https://dates.opentreeoflife.org/v4/dates/synth_node_age/mrcaott1000311ott3643727 -H "content-type:application/json"
 
 ```
 
