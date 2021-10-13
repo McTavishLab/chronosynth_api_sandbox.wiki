@@ -20,13 +20,13 @@ If no dated trees in phylesystem have a node that aligns with that synth node (w
 
 **Output parameters**
 a dictionary with the keys
-* 'query' : queried node
-* 'node_id' : node returned from synth tree
+* `query` : queried node
+* `node_id` : node returned from synth tree
 * `ot:source_node_ages`: [list of dictionaries, with keys as below]
-* `age`: (float) 
-* `source_id` : (string) study_id@tree_id
-* `source_node` : (string) index of matched node in source tree
-* `time_unit` : (string) time unit
+ - `age`: (float) 
+ - `source_id` : (string) study_id@tree_id
+ -  `source_node` : (string) index of matched node in source tree
+ - `time_unit` : (string) time unit
 
 *Example command:*
 
