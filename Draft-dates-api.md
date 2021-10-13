@@ -21,7 +21,7 @@ If no dated trees in phylesystem have a node that aligns with that synth node (w
 **Output parameters**
 a dictionary with the keys
 * `query` : queried node
-* `node_id` : node returned from synth tree
+* `synth_node_id` : node returned from synth tree
 * `ot:source_node_ages`: [list of dictionaries, with keys as below]
  - `age`: (float) 
  - `source_id` : (string) study_id@tree_id
@@ -37,5 +37,4 @@ $ curl -X GET https://dates.opentreeoflife.org/v4/dates/synth_node_age/mrcaott10
 
 *Example result:*    
 ```json
-{"ot:source_node_ages" : [{"age": 9.325001, "source_id": "ot_1592@tree1", "source_node": "node22956", "time_unit": "Myr"}]}
-```
+{"query": "mrcaott1000311ott3643727", "synth_node_id": "mrcaott1000311ott3643727", "ot:source_node_ages": [{"age": 9.325001, "source_id": "ot_1592@tree1", "source_node": "node22956", "time_unit": "Myr"}]} ```
